@@ -1,5 +1,5 @@
 import argparse
-from seestar_shell import deploy, inventory, pack, upload
+from seestar_shell import deploy, firmware, inventory, pack, upload
 
 
 def main():
@@ -10,6 +10,7 @@ def main():
     sub = parser.add_subparsers(dest="command", metavar="COMMAND", required=True)
 
     inventory.add_subparser(sub)
+    firmware.add_subparser(sub)
     pack.add_subparser(sub)
     upload.add_subparser(sub)
     deploy.add_subparser(sub)
